@@ -31,6 +31,17 @@ body {
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
 
+/* Tailwind 4 dropped the pointer cursor on buttons; bring it back site-wide. */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  summary,
+  label[for],
+  select {
+    cursor: pointer;
+  }
+}
+
 /* Shared form controls (public forms + staff) */
 @layer components {
   .field {
