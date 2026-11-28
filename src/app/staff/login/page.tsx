@@ -11,8 +11,8 @@ export const dynamic = "force-dynamic";
 export default async function LoginPage() {
   if (await getStaff()) redirect("/staff");
   return (
-    <main className="flex flex-1 items-center justify-center bg-gradient-to-br from-accent-dark via-[#0e9aa7] to-[#38bdf8] px-4 py-16">
-      <div className="flex w-full max-w-sm flex-col gap-6 rounded-2xl bg-white p-8 shadow-2xl">
+    <main className="flex flex-1 items-center justify-center px-4 py-16">
+      <div className="flex w-full max-w-sm flex-col gap-6 rounded-2xl border border-slate-200 bg-white p-8 shadow-lg">
         <header className="flex flex-col items-center gap-3 text-center">
           <Image src="/logo.png" alt="HomeTech" width={168} height={128} priority />
           <h1 className="text-xl font-semibold text-brand-navy">Вход за служители</h1>
